@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SVG Drawing Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="toolbar">
+      <h1>SVG Drawing Tool</h1>
+
+      <div class="controls">
+        <label>Tool
+          <select id="toolSelect" aria-label="Select drawing tool">
+            <option value="pen">Pen (freehand)</option>
+            <option value="line">Line</option>
+            <option value="rect">Rectangle</option>
+            <option value="circle">Circle</option>
+          </select>
+        </label>
+
+        <label>Stroke color
+          <input id="strokeColor" type="color" value="#0b1220" aria-label="Stroke color">
+        </label>
+
+        <label>Fill color
+          <input id="fillColor" type="color" value="#06b6d4" aria-label="Fill color">
+        </label>
+
+        <label>Stroke width
+          <input id="strokeWidth" type="range" min="1" max="12" value="2" aria-label="Stroke width">
+        </label>
+
+        <label class="checkbox-inline"><input id="useFill" type="checkbox"> Fill shapes</label>
+
+        <button id="undoBtn" title="Undo (Ctrl+Z)">Undo</button>
+        <button id="clearBtn">Clear</button>
+        <button id="exportBtn">Download SVG</button>
+      </div>
+
+      <p class="desc">Draw shapes with mouse or touch. Use the controls to change tool, stroke, and fill. Press <kbd>Ctrl/Cmd+Z</kbd> to undo.</p>
+    </header>
+
+    <section class="canvas-wrap">
+      <svg id="svgCanvas" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid meet" tabindex="0" aria-label="SVG drawing canvas"></svg>
+    </section>
+
+    <footer class="footer">
+      <small>Responsive SVG canvas • Built with HTML, CSS & JavaScript</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

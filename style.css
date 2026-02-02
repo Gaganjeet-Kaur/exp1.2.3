@@ -1,0 +1,27 @@
+:root{--bg:#071126;--card:#0b1220;--accent:#06b6d4;--muted:#9aa4b2}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial;background:linear-gradient(180deg,#071126 0%, #071129 100%);color:#e6eef6;padding:1.25rem}
+.container{max-width:1100px;margin:0 auto}
+.toolbar{margin-bottom:.75rem}
+.toolbar h1{margin:0 0 .25rem;font-size:1.25rem}
+.desc{color:var(--muted);margin:0 0 .75rem}
+.controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.controls label{display:flex;flex-direction:column;font-size:.9rem;color:var(--muted)}
+.controls input[type="color"],.controls select{padding:.35rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+.controls input[type="range"]{width:120px}
+.checkbox-inline{display:flex;align-items:center;gap:.4rem;color:var(--muted);font-size:.95rem}
+.controls button{background:var(--accent);color:#04202a;padding:.45rem .6rem;border-radius:8px;border:none;cursor:pointer}
+.controls button[disabled]{opacity:.5;cursor:not-allowed}
+
+.canvas-wrap{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:0.5rem;border:1px solid rgba(255,255,255,0.03)}
+#svgCanvas{width:100%;height:60vh;display:block;border-radius:8px;background:linear-gradient(180deg, rgba(6,182,212,0.03), transparent);}
+
+.shape-preview{pointer-events:none}
+.footer{margin-top:.5rem;color:var(--muted)}
+
+@media (max-width:520px){
+  .controls{gap:.4rem}
+  .controls label{min-width:120px}
+  #svgCanvas{height:50vh}
+}
